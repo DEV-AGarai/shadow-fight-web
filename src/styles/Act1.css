@@ -1,0 +1,86 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    color: black;
+    text-align:center;
+    background-image: url('../assets/paper bg.webp');
+    background-size: cover;
+    background-position: center;
+
+}
+.Act1{
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.Act1 h1{
+    font-size: 4em;
+    padding: 0 20px;
+    margin-top: 10px;
+}
+.Act1 h2{
+    font-size: 2em;
+    padding: 0 20px;
+}
+.bodyguards{
+    display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+  margin-top: 10px;
+  flex-wrap: wrap;
+}
+.bodyguard{
+    width: 400px;
+    height: 400px;
+    border: 2px solid rgb(63, 61, 61);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'ICA Rubrik';
+    font-size: 2em;
+
+    border: 2px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'ICA Rubrik';
+    font-size: 2em;
+}
+.bodyguard img{
+    width: 50%;
+    height:50%;
+    object-fit: cover;
+    border-radius: 20px;
+}
+.boss{
+    margin-top: 20px;
+    width: 300px;
+    height: 400px;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'ICA Rubrik';
+    font-size: 2em;
+}
+.boss img{
+    width: 90%;
+    height: 90%;
+}
+.text-container{
+    max-width: 80%;
+    margin: auto;
+    text-align: justify;
+    font-family: 'Poppins', sans-serif;
+    font-size: 1.2em;
+    color: black;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    padding: 20px;
+    border-radius: 10px;
+}
